@@ -1,0 +1,15 @@
+.env
+DEMO_CREDENTIALS.txt
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+backend/.ruff_cache/
+backend/*.db
+frontend/hrflow-angular/node_modules/
+frontend/hrflow-angular/dist/
+frontend/hrflow-angular/.angular/
+*.egg-info/
+
